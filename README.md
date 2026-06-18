@@ -1,6 +1,6 @@
 # Retail-Track-
 Retail Trackker Web page for Triveni Traders
-# RetailTrack — Trivedi Traders 
+# RetailTrack — Triveni Traders 
 
 > OkCredit Finternship | Week 4 POC Submission
 > Submitted by: Mitanshi Khandelwal
@@ -20,7 +20,7 @@ Their biggest pain point (discovered via field interview):
 
 ##  Solution — RetailTrack
 A retailer dues management and WhatsApp reminder web app 
-built specifically for Trivedi Traders.
+built specifically for Triveni Traders.
 
 ##  Live Demo
 https://retailtrack-j2ahw00.public.builtwithrocket.new
@@ -34,7 +34,7 @@ https://retailtrack-j2ahw00.public.builtwithrocket.new
 - Reminders log to track all follow-ups
 
 ## 🧪 Hypothesis
-If Trivedi Traders can see all retailer dues color-coded 
+If Triveni Traders can see all retailer dues color-coded 
 by urgency and send WhatsApp reminders in one click — 
 they will follow up with at least 5 overdue retailers 
 in Week 5 and collect payment from at least 2 of them 
@@ -62,7 +62,7 @@ within 7 days.
   real retailer + invoice data
 
 ## Merchant
-**Trivedi Traders**
+**Triveni Traders**
 Wholesale distributor — cleaning & household products
 Location: Jabalpur MP
 Interview conducted as part of OkCredit Finternship W2
