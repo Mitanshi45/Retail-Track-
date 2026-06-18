@@ -8,7 +8,7 @@ Retail Trackker Web page for Triveni Traders
 ---
 
 ## Problem
-Trivedi Traders is a wholesale distributor of cleaning 
+Triveni Traders is a wholesale distributor of cleaning 
 and household products in Devolpur, Kanpur.
 
 Their biggest pain point (discovered via field interview):
